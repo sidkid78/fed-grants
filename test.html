@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title></title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
+<link href="https://cdn.jsdelivr.net/npm/katex-copytex@latest/dist/katex-copytex.min.css" rel="stylesheet" type="text/css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <p>Grant Discovery System - Usage Examples</p>
+<h1 id="simple-discovery-example">Simple Discovery Example</h1>
+<p>Found 10 matching programs</p>
+<p>Top match:</p>
+<ul>
+<li>Agricultural Innovation Fund</li>
+<li>Department: Department of Agriculture</li>
+<li>Score: 0.738</li>
+<li>Funding: $75,000 - $400,000</li>
+</ul>
+<h1 id="step-1-grant-discovery">============================================================
+STEP 1: Grant Discovery</h1>
+<p>Session ID: 46a2016e-5528-43ab-bcfc-b1eb8a984513
+Programs found: 10</p>
+<p>Top 3 matches:</p>
+<ol>
+<li>Community Health Centers (Score: 0.886)</li>
+<li>Rural Healthcare Access (Score: 0.742)</li>
+<li>Affordable Housing Development (Score: 0.657)</li>
+</ol>
+<h1 id="step-2-deep-dive-analysis">============================================================
+STEP 2: Deep-Dive Analysis</h1>
+<p>Program: Community Health Centers
+Complexity: moderate
+Estimated hours: 40
+Competition: Moderate competition - Good chances with strong application</p>
+<h1 id="step-3-similar-programs">============================================================
+STEP 3: Similar Programs</h1>
+<p>Similar programs found: 1</p>
+<ul>
+<li>Rural Healthcare Access (Classification: high_synergy)</li>
+</ul>
+<h1 id="step-4-application-strategy">============================================================
+STEP 4: Application Strategy</h1>
+<p>Strategy developed for 3 programs
+Total duration: 6 weeks
+Total hours: 100</p>
+<h1 id="step-5-export-package">============================================================
+STEP 5: Export Package</h1>
+<h1 id="fed_grants-ps-cuserssidkisourcereposfed_grants--cuserssidkisourcereposfed_grantsvenvscriptspythonexe-cuserssidkisourcereposfed_grantsexamplesuse_sam_datapy">(fed_grants) PS C:\Users\sidki\source\repos\fed_grants&gt; &amp; c:/Users/sidki/source/repos/fed_grants/.venv/Scripts/python.exe c:/Users/sidki/source/repos/fed_grants/examples/use_sam_data.py</h1>
+<h1 id="grant-discovery-system---using-real-samgov-data">Grant Discovery System - Using Real <a href="http://SAM.gov">SAM.gov</a> Data</h1>
+<p>📊 Loading <a href="http://SAM.gov">SAM.gov</a> data...
+Loading <a href="http://SAM.gov">SAM.gov</a> data from: data/AssistanceListings_GrantsGov_PUBLIC_DAILY_20251001.csv
+✓ Loaded with utf-8 encoding
+✓ Loaded 2565 programs
+✓ Adapted to internal format
+✓ Ready to search 2565 federal programs</p>
+<h1 id="example-1-healthcare-nonprofit-in-california">======================================================================
+Example 1: Healthcare Nonprofit in California</h1>
+<p>✓ Session ID: 5cba815a-4060-4d46-9821-6a48f35a1110
+✓ Found 10 matching programs</p>
+<p>Top 5 matches:</p>
+<ol>
+<li>
+<p>Affordable Care Act Program for Early Detection of Certain Medical Conditions Related to Environmental Health Hazards
+Program #: 93.534
+Agency: CENTERS FOR DISEASE CONTROL AND PREVENTION, HEALTH AND HUMAN SERVICES, DEPARTMENT OF
+Relevance Score: 0.449</p>
+</li>
+<li>
+<p>Delta Health Care Services Grant Program
+Program #: 10.874
+Agency: RURAL BUSINESS COOPERATIVE SERVICE, AGRICULTURE, DEPARTMENT OF
+Relevance Score: 0.406</p>
+</li>
+<li>
+<p>Law Enforcement Mental Health and Wellness Act
+Program #: 16.07
+Agency: COMMUNITY ORIENTED POLICING SERVICE, JUSTICE, DEPARTMENT OF
+Relevance Score: 0.406</p>
+</li>
+<li>
+<p>UNIVERSAL SERVICE FUND - RURAL HEALTH CARE
+Program #: 32.005
+Agency: FEDERAL COMMUNICATIONS COMMISSION, FEDERAL COMMUNICATIONS COMMISSION
+Relevance Score: 0.406</p>
+</li>
+<li>
+<p>Veterans State Adult Day Health Care
+Program #: 64.026
+Agency: VA HEALTH ADMINISTRATION CENTER, VETERANS AFFAIRS, DEPARTMENT OF
+Relevance Score: 0.406</p>
+</li>
+</ol>
+<h1 id="analyzing-top-program">======================================================================
+Analyzing Top Program...</h1>
+<p>✓ Program: Affordable Care Act Program for Early Detection of Certain Medical Conditions Related to Environmental Health Hazards
+✓ URL: <a href="https://sam.gov/fal/3b69c6b86a6e4d61987d0f178556a005/view">https://sam.gov/fal/3b69c6b86a6e4d61987d0f178556a005/view</a>
+✓ Complexity: simple
+✓ Estimated Hours: 20</p>
+<h1 id="example-2-educational-institution">======================================================================
+Example 2: Educational Institution</h1>
+<p>✓ Found 10 education-related programs</p>
+<p>Top 3 matches:</p>
+<ol>
+<li>Academic Exchange Programs - Educational Advising and Student Services
+Score: 0.729</li>
+<li>Improving Student Health and Academic Achievement through Nutrition, Physical Activity and the Management of Chronic Conditions in Schools
+Score: 0.729</li>
+<li>State Agency: Farm to School Program Training and Curricula
+Score: 0.686</li>
+</ol>
+<h1 id="summary">======================================================================
+Summary</h1>
+<p>✓ Successfully searched 2565 federal assistance programs
+✓ System is working with real <a href="http://SAM.gov">SAM.gov</a> data</p>
+<p>💡 Tip: Visit the program URLs for complete details:</p>
+<ul>
+<li>Detailed eligibility requirements</li>
+<li>Current funding amounts</li>
+<li>Application deadlines</li>
+<li>Full program descriptions</li>
+</ul>
+<p>📚 Note: This adapter uses heuristics for basic matching.
+For production use, consider fetching full details via API.
+(fed_grants) PS C:\Users\sidki\source\repos\fed_grants&gt; &amp; c:/Users/sidki/source/repos/fed_grants/.venv/Scripts/python.exe c:/Users/sidki/source/repos/fed_grants/explore_sam_data.py</p>
+<h1 id="trying-encoding-utf-8">============================================================
+Trying encoding: utf-8</h1>
+<p>✓ Success with utf-8!</p>
+<p>Dataset shape: (3, 6)
+Total columns: 6</p>
+<p>All columns:</p>
+<ol>
+<li>Program Title</li>
+<li>Program Number</li>
+<li>Agency</li>
+<li>Published Date</li>
+<li>Parent Shortname</li>
+<li>URL</li>
+</ol>
+<h1 id="first-record-sample">============================================================
+First record sample:</h1>
+<p>Program Title                           : Agricultural Research Basic and Applied Research
+Program Number                          : 10.001
+Agency                                  : AGRICULTURAL RESEARCH SERVICE, AGRICULTURE, DEPARTMENT OF
+Published Date                          : Jan 01,1965
+Parent Shortname                        : USDA
+URL                                     : <a href="https://sam.gov/fal/d8d161028bcd44518cf0403bb88cd50c/view">https://sam.gov/fal/d8d161028bcd44518cf0403bb88cd50c/view</a></p>
+
+            <script async src="https://cdn.jsdelivr.net/npm/katex-copytex@latest/dist/katex-copytex.min.js"></script>
+            
+        </body>
+        </html>

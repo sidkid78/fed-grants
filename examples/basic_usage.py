@@ -5,6 +5,13 @@ This script demonstrates how to use the Grant Discovery System
 through its various workflows.
 """
 
+import sys
+from pathlib import Path
+
+# Add project root to Python path
+project_root = Path(__file__).parent.parent
+sys.path.insert(0, str(project_root))
+
 from app.core.module import GrantDiscoveryModule
 from app.api.interface import handle_grant_discovery_workflow
 
@@ -155,7 +162,8 @@ def example_simple_discovery():
         print(f"- Funding: ${top['funding_range'][0]:,} - ${top['funding_range'][1]:,}")
 
 
-if __name__ == "__main__":
+def main():
+    """Main function to run all examples."""
     print("Grant Discovery System - Usage Examples\n")
     
     # Run simple example
@@ -165,4 +173,8 @@ if __name__ == "__main__":
     
     # Run complete workflow
     example_complete_workflow()
+
+
+if __name__ == "__main__":
+    main()
 

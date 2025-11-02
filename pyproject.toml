@@ -1,7 +1,41 @@
 [project]
 name = "fed-grants"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "Integrated Contextual Grant Discovery System"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+authors = [
+    { name = "Federal Assistance Intelligence Team" }
+]
+dependencies = [
+    "pandas>=2.0.0",
+    "python-dateutil>=2.8.2",
+    "pydantic>=2.5.0",
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+grant-discovery = "main:run_server"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+addopts = ["-v", "--tb=short", "--strict-markers"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
